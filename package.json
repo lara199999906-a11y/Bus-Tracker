@@ -1,0 +1,24 @@
+{
+  "name": "bus-tracker",
+  "version": "1.0.0",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Um site para rastreamento de rotas de ônibus com notificações para novas rotas.",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "sql.js": "^1.13.0"
+  },
+  "devDependencies": {
+    "@mapbox/node-pre-gyp": "^2.0.0",
+    "nodemon": "^3.1.10"
+  }
+}
